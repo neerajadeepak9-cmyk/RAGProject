@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Learning Python",
+    "author": "Mark Lutz",
+    "year": 1999,
+    "subject": []
+  },
+  {
+    "title": "Python Cookbook",
+    "author": "Alex Martelli",
+    "year": 2002,
+    "subject": []
+  },
+  {
+    "title": "Python",
+    "author": "Mark Lutz",
+    "year": 1998,
+    "subject": []
+  },
+  {
+    "title": "Fluent Python",
+    "author": "Luciano Ramalho",
+    "year": 2015,
+    "subject": []
+  },
+  {
+    "title": "Black Hat Python",
+    "author": "Justin Seitz",
+    "year": 2014,
+    "subject": []
+  },
+  {
+    "title": "Python For Data Analysis",
+    "author": "Wes McKinney",
+    "year": 2012,
+    "subject": []
+  },
+  {
+    "title": "Core Python Programming",
+    "author": "R. Nageswara Rao",
+    "year": 2016,
+    "subject": []
+  },
+  {
+    "title": "Programming Python",
+    "author": "Mark Lutz",
+    "year": 1996,
+    "subject": []
+  },
+  {
+    "title": "Automate the Boring Stuff with Python",
+    "author": "Al Sweigart",
+    "year": 2015,
+    "subject": []
+  },
+  {
+    "title": "Think Python",
+    "author": "Allen B. Downey",
+    "year": 2009,
+    "subject": []
+  },
+  {
+    "title": "Python",
+    "author": "Joshua Welsh",
+    "year": 2017,
+    "subject": []
+  },
+  {
+    "title": "Core Python programming",
+    "author": "Wesley Chun",
+    "year": 2006,
+    "subject": []
+  },
+  {
+    "title": "Python",
+    "author": "Martin C. Brown",
+    "year": 2001,
+    "subject": []
+  },
+  {
+    "title": "Effective Python",
+    "author": "Brett Slatkin",
+    "year": 2015,
+    "subject": []
+  },
+  {
+    "title": "Python Crash Course, 2nd Edition",
+    "author": "Eric Matthes",
+    "year": 2019,
+    "subject": []
+  },
+  {
+    "title": "Beginning Python",
+    "author": "James R. Payne",
+    "year": 2010,
+    "subject": []
+  },
+  {
+    "title": "Head First Python",
+    "author": "Paul Barry",
+    "year": 2010,
+    "subject": []
+  },
+  {
+    "title": "Python! python!",
+    "author": "Steve Chimombo",
+    "year": 1992,
+    "subject": []
+  },
+  {
+    "title": "Python Crash Course, 3rd Edition",
+    "author": "Eric Matthes",
+    "year": 2022,
+    "subject": []
+  },
+  {
+    "title": "Python for Everybody",
+    "author": "Charles R. Severance",
+    "year": 2016,
+    "subject": []
+  }
+]
